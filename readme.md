@@ -1,9 +1,9 @@
-# E-commerce Backend (Node.js/Express.js)
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="E-commerce API. Users, products, carts, orders and Stripe payments in one Express and MySQL backend."/></p>
 
-## Project Overview
+## <img src="./.github/assets/icon-overview.svg" width="30" align="top" alt=""/> Project Overview
 A robust backend API for an e-commerce platform built with Node.js, Express.js, and MySQL. This backend provides essential e-commerce functionalities with a clean, organized architecture.
 
-## Core Features
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Core Features
 - **Secure Authentication**: JWT-based authentication with role-based access control
 - **User Management**: Registration and login functionality
 - **Product Management**: Complete CRUD operations
@@ -12,38 +12,38 @@ A robust backend API for an e-commerce platform built with Node.js, Express.js, 
 - **Payment Integration**: Secure payment processing via Stripe
 - **Role-Based Access**: Admin and customer permission levels
 
-## Technology Stack
+## <img src="./.github/assets/icon-tech.svg" width="30" align="top" alt=""/> Technology Stack
 - **Backend**: Node.js with Express.js framework
 - **Database**: MySQL
 - **Authentication**: JSON Web Tokens (JWT)
 - **Payment Processing**: Stripe API
 - **API Style**: RESTful architecture
 
-## Project Architecture
+## <img src="./.github/assets/icon-architecture.svg" width="30" align="top" alt=""/> Project Architecture
 ```
-📂 ecommerce_backend
- ├── 📂 controller         # Request handlers for API endpoints
- ├── 📂 controllers        # Additional controllers
- ├── 📂 middleware         # Auth and validation middleware
- ├── 📂 Module             # Core modules
- ├── 📂 node_modules       # Dependencies
- ├── 📂 Router             # API routes definition
- ├── 📂 utils              # Utility functions
- ├── 📂 view               # View templates
- ├── 📄 .env               # Environment variables
- ├── 📄 .gitignore         # Git ignore rules
- ├── 📄 database.sql       # Database schema
- ├── 📄 package-lock.json  # Dependency lock file
- ├── 📄 package.json       # Project dependencies and scripts
- ├── 📄 readme.md          # Project documentation
- ├── 📄 server.js          # Main application entry point
+ecommerce_backend
+ ├── controller         # Request handlers for API endpoints
+ ├── controllers        # Additional controllers
+ ├── middleware         # Auth and validation middleware
+ ├── Module             # Core modules
+ ├── node_modules       # Dependencies
+ ├── Router             # API routes definition
+ ├── utils              # Utility functions
+ ├── view               # View templates
+ ├── .env               # Environment variables
+ ├── .gitignore         # Git ignore rules
+ ├── database.sql       # Database schema
+ ├── package-lock.json  # Dependency lock file
+ ├── package.json       # Project dependencies and scripts
+ ├── readme.md          # Project documentation
+ ├── server.js          # Main application entry point
 ```
 
-## Database Schema
+## <img src="./.github/assets/icon-database.svg" width="30" align="top" alt=""/> Database Schema
 To set up the database, run the provided SQL script:
 - [Download database.sql](file:///D:/Projects/ecommerce/database.sql)
 
-## API Documentation
+## <img src="./.github/assets/icon-api.svg" width="30" align="top" alt=""/> API Documentation
 
 ### Authentication Endpoints
 
@@ -204,7 +204,7 @@ To set up the database, run the provided SQL script:
   }
   ```
 
-## Installation & Setup
+## <img src="./.github/assets/icon-install.svg" width="30" align="top" alt=""/> Installation & Setup
 
 1. **Clone the repository**
    ```
@@ -233,14 +233,14 @@ To set up the database, run the provided SQL script:
    ```
    The API will be running at http://localhost:3000
 
-## Security Considerations
+## <img src="./.github/assets/icon-security.svg" width="30" align="top" alt=""/> Security Considerations
 - JWT tokens secure API endpoints
 - Role-based access prevents unauthorized operations
 - Passwords are encrypted before storage
 - Input validation on all endpoints
 
-## Testing
+## <img src="./.github/assets/icon-test.svg" width="30" align="top" alt=""/> Testing
 Each API endpoint has a test URL provided for easy testing using tools like Postman or cURL.
 
-## Author
+## <img src="./.github/assets/icon-people.svg" width="30" align="top" alt=""/> Author
 Yousef Ahmed Maher
